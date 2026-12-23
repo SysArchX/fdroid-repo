@@ -1,0 +1,18 @@
+# Nunca publicar a chave privada nem o config com a senha
+fdroid/keystore.p12
+fdroid/config.yml
+
+# Arquivos temporarios do fdroidserver
+fdroid/cache/
+fdroid/tmp/
+fdroid/*.log
+fdroid/.fdroid*
+fdroid/repo/index_unsigned.jar
+fdroid/repo/index-v1_unsigned.json
+
+# Sistema
+.DS_Store
+*~
+
+# Status temporario de update
+fdroid/repo/status/

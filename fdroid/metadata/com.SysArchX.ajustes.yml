@@ -1,0 +1,20 @@
+Categories:
+  - System
+License: Unknown
+AuthorName: SysArchX
+WebSite: https://github.com/SysArchX/fdroid-repo
+SourceCode: https://github.com/SysArchX
+IssueTracker: https://github.com/SysArchX/fdroid-repo/issues
+Summary: Configuracoes do sistema com visual iOS 27 e Liquid Glass real
+Description: |-
+  Ajustes e o painel de configuracoes da SysArchX iOS Suite.
+
+  Reconstroi a experiencia do iOS 27 no Android com Liquid Glass real:
+  vidro translucido, blur, bordas com brilho e animacoes nativas. O app
+  reune as opcoes de sistema em uma interface fiel aos prints de referencia.
+
+  Recursos:
+  * Interface com Liquid Glass (blur e transparencia reais)
+  * Icones extraidos do iOS 27
+  * Tema claro e escuro
+  * Textos em portugues do Brasil
