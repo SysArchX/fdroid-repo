@@ -1,0 +1,15 @@
+Categories:
+  - System
+License: Unknown
+AuthorName: SysArchX
+WebSite: https://sysarchx.github.io/fdroid-repo/
+SourceCode: https://github.com/SysArchX
+IssueTracker: https://github.com/SysArchX/fdroid-repo/issues
+Summary: SysArchX Core da SysArchX iOS Suite com visual iOS 27 e Liquid Glass real
+Description: |-
+  SysArchX Core faz parte da SysArchX iOS Suite.
+
+  Reconstroi a experiencia do iOS 27 no Android com Liquid Glass real:
+  vidro translucido, blur, bordas com brilho e animacoes nativas.
+
+  Ajuste o resumo e a descricao em fdroid/metadata/com.sysarchx.core.yml se precisar.
